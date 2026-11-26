@@ -18,13 +18,6 @@ I build modern web applications, REST APIs, and practical software solutions. I'
 
 ---
 
-### 💼 Experience
-
-- **Software Developer — CamSME Solution** | June 2025 – Present
-- **Frontend Developer — IT Khmer** | November 2024 – May 2025
-
----
-
 ### 🎓 Education
 
 **University of South-East Asia**  
