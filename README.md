@@ -42,7 +42,7 @@ Full-Stack Developer building modern web applications, REST APIs, and business m
 <div align="center">
 
 <a href="https://github.com/vinseylaorn/retail-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vinseylaorn&repo=retail-system&theme=tokyonight&hide_border=true" /></a><a href="https://github.com/vinseylaorn/project-sarana"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vinseylaorn&repo=project-sarana&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/vinseylaorn/odooscan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vinseylaorn&repo=odooscan&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/vinseylaorn/personal-finance-management"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vinseylaorn&repo=personal-finance-management&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
